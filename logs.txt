@@ -1,0 +1,21 @@
+2026-04-17 16:35:44.876471 - Received: Looking for 2BHK under 60L in Faridabad
+2026-04-17 16:38:22.720777 - Received: Looking for 2BHK under 60L in Faridabad
+2026-04-17 16:38:27.230105 - Received: Looking for 2BHK under 60L in Faridabad
+2026-04-19 12:21:35.846060 - Incoming: Looking for 2BHK in Faridabad under 60L within 2 weeks
+2026-04-19 12:21:35.856587 - Extracted: {'budget': 'Detected', 'location': 'Faridabad', 'property_type': '2BHK', 'timeline': None}
+2026-04-19 12:21:35.856832 - Category: WARM
+2026-04-19 12:21:40.010714 - Incoming: 
+2026-04-19 12:21:40.056219 - Extracted: {'budget': None, 'location': None, 'property_type': None, 'timeline': None}
+2026-04-19 12:21:40.056502 - Category: COLD
+2026-04-19 12:25:37.601829 - Incoming: Looking for villa in Gurgaon under 2 crore within 2 weeks
+2026-04-19 12:25:37.613870 - Extracted: {'budget': '2 CR', 'location': 'Gurgaon', 'property_type': 'VILLA', 'timeline': 'Short-term'}
+2026-04-19 12:25:37.614142 - Category: HOT
+2026-04-19 12:26:14.409363 - Incoming: Looking for villa in Gurgaon under 20 lakhs within 12 months
+2026-04-19 12:26:14.421411 - Extracted: {'budget': '20 L', 'location': 'Gurgaon', 'property_type': 'VILLA', 'timeline': 'Short-term'}
+2026-04-19 12:26:14.421651 - Category: HOT
+2026-04-19 12:33:35.963186 - Incoming: Looking for villa in Gurgaon under 50 lakhs within 12 months
+2026-04-19 12:33:35.972769 - Extracted: {'budget': '50 L', 'location': 'Gurgaon', 'property_type': 'VILLA', 'timeline': 'Long-term'}
+2026-04-19 12:33:35.973015 - Category: COLD
+2026-04-19 12:34:12.604318 - Incoming: looking for a 1bhk house in faridabad under 15 lakhs within 1 week
+2026-04-19 12:34:12.627506 - Extracted: {'budget': '15 L', 'location': 'Faridabad', 'property_type': '1BHK', 'timeline': 'Short-term'}
+2026-04-19 12:34:12.627940 - Category: HOT
