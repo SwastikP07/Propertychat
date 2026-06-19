@@ -27,13 +27,13 @@ def dashboard():
         color = "white"
 
         if status == "HOT":
-            color = "#22c55e"
+            color = "#ef4444"
 
         elif status == "WARM":
             color = "#f59e0b"
 
         elif status == "COLD":
-            color = "#ef4444"
+            color = "#22c55e"
 
 
         rows += f"""
@@ -192,7 +192,7 @@ def app():
 <html>
 <head>
 
-<title>PropertyAI</title>
+<title>PBinny Kakkar & Associates</title>
 
 <style>
 
@@ -288,7 +288,7 @@ cursor:pointer;
 
 <div class="header">
 
-💬 PropertyAI Assistant
+Binny Kakkar & Associates
 
 </div>
 

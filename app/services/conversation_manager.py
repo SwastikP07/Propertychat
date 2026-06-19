@@ -11,7 +11,7 @@ conversation_steps = [
 questions = {
 
     "name":
-    "👋 Welcome to PropertyAI. What's your name?",
+    "Welcome to Binny Kakkar & Associates. What's your name?",
 
     "phone":
     "Please share your phone number.",

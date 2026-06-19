@@ -49,7 +49,7 @@ def start_chat():
     return {
 
         "response":
-        """👋 Welcome to PropertyAI
+        """Welcome to Binny Kakkar & Associates
 
 I'm here to help you find the right property.
 
@@ -134,35 +134,8 @@ def webhook(msg: Message):
 
         response = f"""
 
-✅ Details Captured Successfully
+Thanks {lead.name}, we received your details. We will contact you shortly on {lead.phone}. Look out for any mails at {lead.email}.
 
-
-👤 Name:
-{lead.name}
-
-📞 Phone:
-{lead.phone}
-
-📧 Email:
-{lead.email}
-
-📍 Location:
-{lead.location}
-
-🏠 Property:
-{lead.property_type}
-
-💰 Budget:
-{lead.budget}
-
-⏱ Timeline:
-{lead.timeline}
-
-⭐ Status:
-{lead.category}
-
-
-Our team will contact you shortly.
 """
 
 
