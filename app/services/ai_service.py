@@ -6,10 +6,6 @@ def extract_field(step, text):
     text = text.strip()
     lower = text.lower()
 
-    # ======================
-    # NAME
-    # ======================
-
     if step == "name":
 
         name = re.sub(
@@ -20,10 +16,6 @@ def extract_field(step, text):
 
         return name.title()
 
-
-    # ======================
-    # PHONE
-    # ======================
 
     elif step == "phone":
 
@@ -38,10 +30,6 @@ def extract_field(step, text):
         return None
 
 
-    # ======================
-    # EMAIL
-    # ======================
-
     elif step == "email":
 
         email = re.fullmatch(
@@ -53,11 +41,6 @@ def extract_field(step, text):
             return email.group()
 
         return None
-
-
-    # ======================
-    # LOCATION
-    # ======================
 
     elif step == "location":
 
@@ -96,10 +79,6 @@ def extract_field(step, text):
         return None
 
 
-    # ======================
-    # PROPERTY TYPE
-    # ======================
-
     elif step == "property_type":
 
         property_types = {
@@ -137,11 +116,6 @@ def extract_field(step, text):
 
         return text.title()
 
-
-    # ======================
-    # BUDGET
-    # ======================
-
     elif step == "budget":
 
         budget = re.search(
@@ -160,11 +134,6 @@ def extract_field(step, text):
             return f"{amount} {unit}"
 
         return None
-
-
-    # ======================
-    # TIMELINE
-    # ======================
 
     elif step == "timeline":
 

@@ -4,11 +4,6 @@ from app.models.lead_model import SessionLocal, Lead
 
 router = APIRouter()
 
-
-# ==========================
-# ADMIN DASHBOARD
-# ==========================
-
 @router.get("/dashboard")
 def dashboard():
 
@@ -178,11 +173,6 @@ background:#1f2937;
 
     return HTMLResponse(content=html)
 
-
-
-# ==========================
-# CUSTOMER CHAT PAGE
-# ==========================
 
 @router.get("/app")
 def app():
