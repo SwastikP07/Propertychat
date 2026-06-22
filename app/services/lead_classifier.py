@@ -9,19 +9,30 @@ def classify_lead(data):
         score += 1
 
     if data.budget:
-        score += 1
+
+        budget = data.budget.lower()
+
+        if "cr" in budget:
+            score += 2
+
+        elif "l" in budget:
+            score += 1
 
     if data.timeline:
 
         if data.timeline == "Short-term":
+            score += 3
+
+        elif data.timeline == "Mid-term":
             score += 2
+
         else:
             score += 1
 
-    if score >= 5:
+    if score >= 7:
         return "HOT"
 
-    elif score >= 3:
+    elif score >= 5:
         return "WARM"
 
     return "COLD"
